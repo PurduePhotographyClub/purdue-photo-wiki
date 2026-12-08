@@ -17,13 +17,13 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "typescript": "^7.0.2"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
     "tailwindcss": "4.3.5",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.171.0"
   },
   "overrides": {
     "devalue": "5.9.4",
